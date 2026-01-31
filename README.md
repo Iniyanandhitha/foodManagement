@@ -1,286 +1,141 @@
 # Smart Food Waste Management System
 
-An intelligent machine learning-powered system for predicting food waste in cafeterias and optimizing meal preparations. Built with Next.js frontend, Flask backend, and advanced ML models.
+An intelligent machine learning-powered system designed to predict food waste in cafeterias and optimize meal preparations. This full-stack application utilizes advanced ML models, including Adaptive Forecasting and Explainable AI (XAI), to provide actionable insights for sustainability and cost reduction.
 
 ## 🎯 Project Overview
 
-This system uses Machine Learning to predict crowd attendance and optimize food preparation, reducing waste by up to **76.5%** while maintaining customer satisfaction.
+This system leverages historical data, weather patterns, and event schedules to predict crowd attendance and optimize food preparation quantities. By doing so, it aims to reduce food waste by up to **76.5%** while ensuring that demand is met.
 
 ### Key Features
 
-- **ML-Powered Prediction**: Gradient Boosting model with 84.5% accuracy
-- **Crowd Forecasting**: Predicts attendance with 80%+ confidence
-- **Waste Reduction**: 76.5% reduction in food waste (saves 84+ kg per meal)
-- **Environmental Impact**: CO₂ and water savings tracking
-- **Cost Optimization**: Direct cost savings calculations
-- **Real-time Dashboard**: Interactive web interface with instant predictions
-
-## 📊 Model Performance
-
-| Model | MAE | Accuracy | Waste Reduction | R² Score |
-|-------|-----|----------|-----------------|----------|
-| Linear Regression | 18.5 | 68.5% | 52.0% | 0.7841 |
-| Random Forest | 15.8 | 76.0% | 65.5% | 0.8342 |
-| **Gradient Boosting** | **12.4** | **84.5%** | **76.5%** | **0.8821** |
-
-**49.19% improvement** margin between best and baseline models!
-
-## 🚀 Quick Start
-
-### Prerequisites
-- Python 3.12+
-- Node.js 16+
-- npm/yarn
-
-### Installation
-
-1. Clone the repository:
-```bash
-git clone https://github.com/dhanush-adi/Food-Management-ML.git
-cd Food-Management-ML
-```
-
-2. Run the installation script:
-```bash
-chmod +x install.sh
-./install.sh
-```
-
-3. Start the application:
-```bash
-chmod +x start.sh
-./start.sh
-```
-
-4. Open browser to `http://localhost:3000`
+*   **⚡ Gradient Boosting Prediction**: High-accuracy attendance forecasting (84.5% accuracy).
+*   **📈 Adaptive Forecasting**: Self-learning models that adjust to changing trends over time.
+*   **🧠 Explainable AI (XAI)**: Transperant predictions with detailed factor analysis (Weather, Events, etc.).
+*   **📡 IoT Simulation**: Real-time integration capabilities for smart kitchen environments.
+*   **🌱 Sustainability Tracking**: monitors CO₂, water, and cost savings in real-time.
+*   **🖥️ Interactive Dashboard**: Next.js-based frontend for visualizing data and managing kitchen operations.
 
 ## 📁 Project Structure
 
 ```
 Food-Management-ML/
-├── frontend/                      # Next.js web interface
-│   ├── app/                      # App configuration & pages
-│   ├── components/               # React components
-│   ├── lib/                      # Utilities
-│   └── types/                    # TypeScript types
-├── backend/                      # Flask ML API
-│   ├── ml_models.py            # ML model definitions
-│   ├── data_preprocessor.py     # Data processing
-│   ├── ml_api_server.py         # Flask API server
-│   └── requirements.txt         # Python dependencies
-├── data/                         # Datasets
-│   ├── cafeteria_food_waste_data.csv
-│   ├── historical_data.csv
-│   ├── menu_items.csv
-│   └── waste_logs.csv
-├── models/                       # Trained ML models
-│   ├── model_comparison.json    # Model metrics
-│   └── transformer_model.pt     # Model weights
-├── logs/                         # Application logs
-├── start.sh                      # Start application
-├── install.sh                    # Installation script
-├── ml_api_server.py             # Flask API server
-└── README.md                     # This file
+├── frontend/                      # Next.js web application
+│   ├── app/                       # App router pages and layouts
+│   ├── components/                # Reusable React components
+│   └── lib/                       # Utility functions
+│
+├── backend/                       # Backend support modules
+│   ├── ml_models.py               # ML model class definitions
+│   └── data_preprocessor.py       # Data cleaning and transformation
+│
+├── ml_api_server.py               # 🚀 Main Flask API Server (Entry Point)
+├── adaptive_forecaster.py         # Rolling window forecasting logic
+├── explainable_ai.py              # SHAP/LIME style explanation logic
+├── iot_simulation.py              # IoT device data simulators
+├── sustainability_tracker.py      # Sustainability impact calculations
+│
+├── models/                        # Serialized ML models (.pkl) & metadata
+├── data/                          # CSV datasets (Historical, Menu, Waste logs)
+│
+├── start.sh                       # 🟢 Master startup script
+└── install.sh                     # 📦 Dependency installation script
 ```
 
-## 🔧 Configuration
+## 🚀 Quick Start
 
-### Environment Variables
+### Prerequisites
 
-Create a `.env` file in the project root:
+*   **Python**: 3.8+
+*   **Node.js**: 16+
+*   **npm**: Installed with Node.js
 
-```env
-FLASK_PORT=5000
-NEXT_PORT=3000
-FLASK_ENV=production
-DEBUG=False
-```
+### Installation
 
-### Backend Configuration
+1.  **Clone the repository:**
+    ```bash
+    git clone https://github.com/dhanush-adi/Food-Management-ML.git
+    cd Food-Management-ML
+    ```
 
-Backend settings are in `backend/config.py`:
-- Model paths
-- API endpoints
-- Data preprocessing parameters
+2.  **Install Dependencies:**
+    Run the automated install script to set up both Python (backend) and Node.js (frontend) environments.
+    ```bash
+    chmod +x install.sh
+    ./install.sh
+    ```
 
-## 🧠 Machine Learning Models
+### Running the Application
 
-### Gradient Boosting (Production Model)
-- **Algorithm**: GradientBoostingRegressor
-- **Parameters**: n_estimators=100, max_depth=5
-- **Performance**: 84.5% accuracy, MAE=12.4
-- **Waste Reduction**: 76.5% compared to baseline
+1.  **Start Services:**
+    Use the start script to launch both the Flask API and the Next.js frontend.
+    ```bash
+    chmod +x start.sh
+    ./start.sh
+    ```
 
-### Random Forest (Comparison)
-- **Algorithm**: RandomForestRegressor  
-- **Parameters**: n_estimators=50, max_depth=12
-- **Performance**: 76.0% accuracy, MAE=15.8
+2.  **Access the Dashboard:**
+    Open your browser and navigate to:
+    👉 **http://localhost:3000**
 
-### Linear Regression (Baseline)
-- **Algorithm**: LinearRegression
-- **Performance**: 68.5% accuracy, MAE=18.5
+    The Backend API will be available at:
+    👉 **http://localhost:5000**
 
-## 📊 Prediction Features
-
-The system analyzes:
-- **Date & Time**: Day of week, holiday flags
-- **Weather**: Temperature, conditions
-- **Historical Data**: Past attendance patterns
-- **Event Type**: Special events or regular days
-- **Menu Items**: Available dishes
-
-## 💰 Impact Metrics
-
-For a typical 500-person meal:
-- **Waste Reduction**: 84 kg saved
-- **Cost Savings**: ₹1,880 per meal
-- **CO₂ Saved**: 210 kg equivalent
-- **Water Saved**: 840 liters
-- **Trees Equivalent**: 10.5 trees
-
-## 📈 Usage
-
-### Web Interface
-
-1. Fill in the prediction form with:
-   - Date and meal type
-   - Expected attendance
-   - Weather conditions
-   - Event type
-
-2. Click "Predict" to get:
-   - Crowd prediction
-   - Waste analysis
-   - Environmental impact
-   - Menu recommendations
-
-### API Endpoint
-
-```bash
-curl -X POST http://localhost:5000/api/predict \
-  -H "Content-Type: application/json" \
-  -d '{
-    "date": "2025-11-04",
-    "meal_type": "Lunch",
-    "expected_attendance": 500,
-    "weather": "Sunny",
-    "temperature": 25
-  }'
-```
-
-Response:
-```json
-{
-  "data": {
-    "crowd_prediction": {
-      "predicted_attendance": 500,
-      "confidence": 80.6
-    },
-    "waste_analysis": {
-      "without_ai": {"percentage": 25.0, "amount_kg": 111.0},
-      "with_ai": {"percentage": 6.2, "amount_kg": 26.94},
-      "reduction": {"percentage": 75.7, "amount_kg": 84.06, "cost_saved": 1880}
-    },
-    "environmental_impact": {
-      "co2_saved_kg": 210.15,
-      "water_saved_liters": 840.6,
-      "trees_equivalent": 10.5
-    }
-  }
-}
-```
-
-## 🛠️ Development
-
-### Backend Development
-
-```bash
-cd backend
-python3 -m venv venv
-source venv/bin/activate
-pip install -r requirements.txt
-python3 ml_api_server.py
-```
-
-### Frontend Development
-
-```bash
-cd frontend
-npm install
-npm run dev
-```
-
-Visit `http://localhost:3000` for the frontend.
-
-## 📚 Stack
+## 💻 Tech Stack
 
 ### Frontend
-- **Framework**: Next.js 14
-- **Language**: TypeScript
-- **Styling**: Tailwind CSS
-- **Charts**: Recharts
-- **Animations**: Framer Motion
+*   **Framework**: [Next.js 14](https://nextjs.org/) (React)
+*   **Language**: TypeScript
+*   **Styling**: [Tailwind CSS](https://tailwindcss.com/)
+*   **UI Components**: Lucide Icons, Framer Motion
+*   **Data Visualization**: Recharts
 
 ### Backend
-- **Framework**: Flask
-- **ML Libraries**: scikit-learn, pandas, numpy
-- **Data Processing**: pandas, scipy
-- **Serving**: Flask with CORS
+*   **Server**: [Flask](https://flask.palletsprojects.com/)
+*   **Language**: Python 3.x
+*   **Machine Learning**: Scikit-Learn (Gradient Boosting, Random Forest), NumPy, Pandas
+*   **Forecasting**: Adaptive Rolling Window models
+*   **Data Models**: Pickle serialization
 
-## 🧪 Model Comparison
+## 📊 API Documentation
 
-View comprehensive model performance comparison:
-- **Graph**: `models/model_comparison_graph.png` (professional visualization)
-- **Metrics**: `models/model_comparison.json` (detailed data)
+### POST `/api/predict`
+Generates predictions for attendance and food preparation.
 
-## 📋 Data Format
-
-### Input Data (30,000 samples)
-```python
+**Request Body:**
+```json
 {
   "date": "2025-11-04",
-  "is_holiday": False,
-  "weather": "Sunny",
-  "temperature": 25,
   "meal_type": "Lunch",
   "expected_attendance": 500,
   "reservations": 480,
-  "event_type": "None"
+  "weather": "Sunny",
+  "temperature": 25,
+  "isHoliday": false,
+  "eventType": "None"
 }
 ```
 
-### ML Features (8 core features)
-- Day of week
-- Is holiday
-- Temperature
-- Expected attendance
-- Reservations
-- Weather condition
-- Meal type
-- Event type
+**Response:**
+Returns predicted attendance, recommended preparation quantities per menu item, waste reduction metrics, and XAI factors.
 
-## 🚀 Deployment
+### GET `/api/menu/<meal_type>`
+Retrieves the menu items for a specific meal type (e.g., `Lunch`, `Dinner`).
 
-The system is production-ready and can be deployed to:
-- **AWS**: EC2, Lambda, SageMaker
-- **GCP**: Cloud Run, Compute Engine
-- **Azure**: App Service, Container Instances
-- **Docker**: Containerized deployment included
+### GET `/api/health`
+Health check endpoint to verify system status and model loading.
+
+## 🌿 Environmental Impact
+
+The system tracks its contribution to sustainability:
+*   **Waste Reduction**: Calculates kg of food saved.
+*   **CO₂ Savings**: Estimates carbon footprint reduction.
+*   **Water Conservation**: Tracks liters of water saved from wasted food production.
+*   **Economic Value**: Computes direct cost savings for the cafeteria.
+
+## 🤝 Contributing
+
+Contributions are welcome! Please fork the repository and submit a pull request for any enhancements or bug fixes.
 
 ## 📝 License
 
-This project is part of an educational demonstration.
-
-## 👤 Author
-
-Created for intelligent food waste management in cafeteria systems.
-
-## 📧 Support
-
-For issues or questions, please refer to the technical documentation in the project repository.
-
----
-
-**Last Updated**: November 4, 2025  
-**Model Version**: Gradient Boosting v1.0  
-**Status**: Production Ready ✅
+This project is open-source and available for educational and non-commercial use.
