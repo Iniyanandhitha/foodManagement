@@ -1,0 +1,62 @@
+# Core Data Science & ML
+numpy>=1.24.0
+pandas>=2.0.0
+scikit-learn>=1.3.0
+scipy>=1.11.0
+
+# Advanced ML Models
+lightgbm>=4.0.0
+xgboost>=2.0.0
+tensorflow>=2.13.0
+keras>=2.13.0
+torch>=2.0.0
+
+# Time Series & Forecasting
+prophet>=1.1.0
+statsmodels>=0.14.0
+pmdarima>=2.0.0
+
+# Explainable AI
+shap>=0.42.0
+lime>=0.2.0
+
+# API & Web Framework
+flask>=2.3.0
+flask-cors>=4.0.0
+fastapi>=0.100.0
+uvicorn>=0.23.0
+streamlit>=1.25.0
+
+# Database
+sqlalchemy>=2.0.0
+pymongo>=4.4.0
+
+# Visualization
+matplotlib>=3.7.0
+seaborn>=0.12.0
+plotly>=5.15.0
+
+# Utils
+python-dateutil>=2.8.2
+pytz>=2023.3
+requests>=2.31.0
+pyyaml>=6.0
+
+# API & Web Framework
+Flask>=3.0.0
+Flask-CORS>=4.0.0
+gunicorn>=21.2.0
+
+# IoT Simulation
+paho-mqtt>=1.6.1
+simpy>=4.0.1
+
+# Testing
+pytest>=7.4.0
+pytest-cov>=4.1.0
+
+# Development
+jupyter>=1.0.0
+ipython>=8.14.0
+black>=23.7.0
+

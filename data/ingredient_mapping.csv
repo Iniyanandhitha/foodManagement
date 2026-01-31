@@ -1,0 +1,226 @@
+menu_item,meal_type,category,ingredient,quantity_per_serving,unit,co2_per_unit,water_per_unit
+Idli Sambar,Breakfast,Indian,Wheat Flour,0.1,kg,1.2,1800
+Idli Sambar,Breakfast,Indian,Eggs,0.3,dozen,4.8,3300
+Idli Sambar,Breakfast,Indian,Paneer,0.18,kg,8.0,5000
+Idli Sambar,Breakfast,Indian,Milk,0.29,liter,1.9,1000
+Idli Sambar,Breakfast,Indian,Vegetables,0.27,kg,0.4,300
+Dosa,Breakfast,Indian,Spices,0.28,kg,1.5,500
+Dosa,Breakfast,Indian,Milk,0.22,liter,1.9,1000
+Dosa,Breakfast,Indian,Paneer,0.21,kg,8.0,5000
+Dosa,Breakfast,Indian,Vegetables,0.13,kg,0.4,300
+Dosa,Breakfast,Indian,Oil,0.12,liter,3.0,2000
+Poha,Breakfast,Indian,Milk,0.22,liter,1.9,1000
+Poha,Breakfast,Indian,Eggs,0.25,dozen,4.8,3300
+Poha,Breakfast,Indian,Paneer,0.29,kg,8.0,5000
+Poha,Breakfast,Indian,Chicken,0.23,kg,6.9,4300
+Upma,Breakfast,Indian,Eggs,0.16,dozen,4.8,3300
+Upma,Breakfast,Indian,Vegetables,0.27,kg,0.4,300
+Upma,Breakfast,Indian,Milk,0.23,liter,1.9,1000
+Paratha,Breakfast,Indian,Paneer,0.14,kg,8.0,5000
+Paratha,Breakfast,Indian,Chicken,0.18,kg,6.9,4300
+Paratha,Breakfast,Indian,Milk,0.08,liter,1.9,1000
+Paratha,Breakfast,Indian,Lentils,0.2,kg,0.9,5000
+Pancakes,Breakfast,Continental,Vegetables,0.23,kg,0.4,300
+Pancakes,Breakfast,Continental,Rice,0.12,kg,2.7,2500
+Pancakes,Breakfast,Continental,Milk,0.13,liter,1.9,1000
+Pancakes,Breakfast,Continental,Wheat Flour,0.24,kg,1.2,1800
+French Toast,Breakfast,Continental,Rice,0.29,kg,2.7,2500
+French Toast,Breakfast,Continental,Eggs,0.15,dozen,4.8,3300
+French Toast,Breakfast,Continental,Spices,0.08,kg,1.5,500
+French Toast,Breakfast,Continental,Milk,0.15,liter,1.9,1000
+Omelette,Breakfast,Continental,Chicken,0.21,kg,6.9,4300
+Omelette,Breakfast,Continental,Eggs,0.16,dozen,4.8,3300
+Omelette,Breakfast,Continental,Spices,0.21,kg,1.5,500
+Omelette,Breakfast,Continental,Paneer,0.21,kg,8.0,5000
+Cereal,Breakfast,Continental,Rice,0.18,kg,2.7,2500
+Cereal,Breakfast,Continental,Oil,0.17,liter,3.0,2000
+Cereal,Breakfast,Continental,Wheat Flour,0.29,kg,1.2,1800
+Cereal,Breakfast,Continental,Paneer,0.21,kg,8.0,5000
+Cereal,Breakfast,Continental,Lentils,0.29,kg,0.9,5000
+Vada,Breakfast,South Indian,Eggs,0.23,dozen,4.8,3300
+Vada,Breakfast,South Indian,Lentils,0.07,kg,0.9,5000
+Pongal,Breakfast,South Indian,Oil,0.15,liter,3.0,2000
+Pongal,Breakfast,South Indian,Milk,0.24,liter,1.9,1000
+Uttapam,Breakfast,South Indian,Vegetables,0.22,kg,0.4,300
+Uttapam,Breakfast,South Indian,Rice,0.26,kg,2.7,2500
+Uttapam,Breakfast,South Indian,Milk,0.28,liter,1.9,1000
+Uttapam,Breakfast,South Indian,Oil,0.13,liter,3.0,2000
+Uttapam,Breakfast,South Indian,Lentils,0.24,kg,0.9,5000
+Rava Idli,Breakfast,South Indian,Oil,0.06,liter,3.0,2000
+Rava Idli,Breakfast,South Indian,Eggs,0.23,dozen,4.8,3300
+Fruit Bowl,Breakfast,Healthy,Lentils,0.07,kg,0.9,5000
+Fruit Bowl,Breakfast,Healthy,Chicken,0.06,kg,6.9,4300
+Fruit Bowl,Breakfast,Healthy,Spices,0.13,kg,1.5,500
+Fruit Bowl,Breakfast,Healthy,Milk,0.16,liter,1.9,1000
+Oats,Breakfast,Healthy,Lentils,0.19,kg,0.9,5000
+Oats,Breakfast,Healthy,Vegetables,0.25,kg,0.4,300
+Oats,Breakfast,Healthy,Oil,0.1,liter,3.0,2000
+Oats,Breakfast,Healthy,Milk,0.09,liter,1.9,1000
+Oats,Breakfast,Healthy,Chicken,0.06,kg,6.9,4300
+Smoothie Bowl,Breakfast,Healthy,Spices,0.23,kg,1.5,500
+Smoothie Bowl,Breakfast,Healthy,Rice,0.28,kg,2.7,2500
+Smoothie Bowl,Breakfast,Healthy,Lentils,0.11,kg,0.9,5000
+Smoothie Bowl,Breakfast,Healthy,Wheat Flour,0.1,kg,1.2,1800
+Sprouts Salad,Breakfast,Healthy,Eggs,0.12,dozen,4.8,3300
+Sprouts Salad,Breakfast,Healthy,Rice,0.15,kg,2.7,2500
+Sprouts Salad,Breakfast,Healthy,Oil,0.19,liter,3.0,2000
+Dal Rice,Lunch,Indian,Spices,0.27,kg,1.5,500
+Dal Rice,Lunch,Indian,Eggs,0.13,dozen,4.8,3300
+Dal Rice,Lunch,Indian,Vegetables,0.13,kg,0.4,300
+Chole Bhature,Lunch,Indian,Eggs,0.22,dozen,4.8,3300
+Chole Bhature,Lunch,Indian,Vegetables,0.27,kg,0.4,300
+Chole Bhature,Lunch,Indian,Spices,0.08,kg,1.5,500
+Rajma Rice,Lunch,Indian,Lentils,0.21,kg,0.9,5000
+Rajma Rice,Lunch,Indian,Eggs,0.28,dozen,4.8,3300
+Rajma Rice,Lunch,Indian,Paneer,0.23,kg,8.0,5000
+Paneer Curry,Lunch,Indian,Spices,0.28,kg,1.5,500
+Paneer Curry,Lunch,Indian,Vegetables,0.26,kg,0.4,300
+Paneer Curry,Lunch,Indian,Chicken,0.06,kg,6.9,4300
+Biryani,Lunch,Indian,Lentils,0.28,kg,0.9,5000
+Biryani,Lunch,Indian,Vegetables,0.15,kg,0.4,300
+Biryani,Lunch,Indian,Wheat Flour,0.28,kg,1.2,1800
+Fried Rice,Lunch,Chinese,Milk,0.1,liter,1.9,1000
+Fried Rice,Lunch,Chinese,Rice,0.13,kg,2.7,2500
+Fried Rice,Lunch,Chinese,Lentils,0.19,kg,0.9,5000
+Fried Rice,Lunch,Chinese,Chicken,0.09,kg,6.9,4300
+Noodles,Lunch,Chinese,Lentils,0.11,kg,0.9,5000
+Noodles,Lunch,Chinese,Milk,0.21,liter,1.9,1000
+Noodles,Lunch,Chinese,Vegetables,0.25,kg,0.4,300
+Noodles,Lunch,Chinese,Spices,0.14,kg,1.5,500
+Noodles,Lunch,Chinese,Chicken,0.08,kg,6.9,4300
+Manchurian,Lunch,Chinese,Chicken,0.24,kg,6.9,4300
+Manchurian,Lunch,Chinese,Lentils,0.13,kg,0.9,5000
+Manchurian,Lunch,Chinese,Wheat Flour,0.26,kg,1.2,1800
+Manchurian,Lunch,Chinese,Eggs,0.2,dozen,4.8,3300
+Manchurian,Lunch,Chinese,Paneer,0.25,kg,8.0,5000
+Spring Rolls,Lunch,Chinese,Vegetables,0.27,kg,0.4,300
+Spring Rolls,Lunch,Chinese,Chicken,0.24,kg,6.9,4300
+Spring Rolls,Lunch,Chinese,Oil,0.2,liter,3.0,2000
+Spring Rolls,Lunch,Chinese,Milk,0.11,liter,1.9,1000
+Spring Rolls,Lunch,Chinese,Spices,0.09,kg,1.5,500
+Pasta,Lunch,Continental,Oil,0.25,liter,3.0,2000
+Pasta,Lunch,Continental,Chicken,0.07,kg,6.9,4300
+Pizza,Lunch,Continental,Chicken,0.24,kg,6.9,4300
+Pizza,Lunch,Continental,Lentils,0.27,kg,0.9,5000
+Pizza,Lunch,Continental,Wheat Flour,0.19,kg,1.2,1800
+Pizza,Lunch,Continental,Spices,0.17,kg,1.5,500
+Pizza,Lunch,Continental,Rice,0.08,kg,2.7,2500
+Burger,Lunch,Continental,Paneer,0.19,kg,8.0,5000
+Burger,Lunch,Continental,Eggs,0.07,dozen,4.8,3300
+Burger,Lunch,Continental,Vegetables,0.09,kg,0.4,300
+Sandwich,Lunch,Continental,Eggs,0.15,dozen,4.8,3300
+Sandwich,Lunch,Continental,Rice,0.13,kg,2.7,2500
+Sandwich,Lunch,Continental,Paneer,0.29,kg,8.0,5000
+Sandwich,Lunch,Continental,Milk,0.25,liter,1.9,1000
+Sandwich,Lunch,Continental,Vegetables,0.19,kg,0.4,300
+Sambar Rice,Lunch,South Indian,Milk,0.05,liter,1.9,1000
+Sambar Rice,Lunch,South Indian,Vegetables,0.09,kg,0.4,300
+Sambar Rice,Lunch,South Indian,Lentils,0.24,kg,0.9,5000
+Sambar Rice,Lunch,South Indian,Paneer,0.27,kg,8.0,5000
+Rasam Rice,Lunch,South Indian,Wheat Flour,0.16,kg,1.2,1800
+Rasam Rice,Lunch,South Indian,Vegetables,0.16,kg,0.4,300
+Rasam Rice,Lunch,South Indian,Eggs,0.14,dozen,4.8,3300
+Curd Rice,Lunch,South Indian,Chicken,0.25,kg,6.9,4300
+Curd Rice,Lunch,South Indian,Lentils,0.21,kg,0.9,5000
+Lemon Rice,Lunch,South Indian,Eggs,0.11,dozen,4.8,3300
+Lemon Rice,Lunch,South Indian,Lentils,0.24,kg,0.9,5000
+Lemon Rice,Lunch,South Indian,Chicken,0.26,kg,6.9,4300
+Lemon Rice,Lunch,South Indian,Oil,0.24,liter,3.0,2000
+Salad Bowl,Lunch,Healthy,Lentils,0.12,kg,0.9,5000
+Salad Bowl,Lunch,Healthy,Oil,0.27,liter,3.0,2000
+Salad Bowl,Lunch,Healthy,Milk,0.16,liter,1.9,1000
+Salad Bowl,Lunch,Healthy,Rice,0.25,kg,2.7,2500
+Grilled Chicken,Lunch,Healthy,Wheat Flour,0.2,kg,1.2,1800
+Grilled Chicken,Lunch,Healthy,Chicken,0.15,kg,6.9,4300
+Grilled Chicken,Lunch,Healthy,Oil,0.26,liter,3.0,2000
+Grilled Chicken,Lunch,Healthy,Paneer,0.13,kg,8.0,5000
+Grilled Chicken,Lunch,Healthy,Eggs,0.09,dozen,4.8,3300
+Quinoa Bowl,Lunch,Healthy,Lentils,0.23,kg,0.9,5000
+Quinoa Bowl,Lunch,Healthy,Rice,0.15,kg,2.7,2500
+Quinoa Bowl,Lunch,Healthy,Wheat Flour,0.13,kg,1.2,1800
+Roti Sabzi,Dinner,Indian,Vegetables,0.24,kg,0.4,300
+Roti Sabzi,Dinner,Indian,Milk,0.29,liter,1.9,1000
+Roti Sabzi,Dinner,Indian,Lentils,0.08,kg,0.9,5000
+Paratha,Dinner,Indian,Spices,0.24,kg,1.5,500
+Paratha,Dinner,Indian,Lentils,0.19,kg,0.9,5000
+Paratha,Dinner,Indian,Eggs,0.1,dozen,4.8,3300
+Paratha,Dinner,Indian,Vegetables,0.28,kg,0.4,300
+Paratha,Dinner,Indian,Milk,0.19,liter,1.9,1000
+Pulao,Dinner,Indian,Oil,0.07,liter,3.0,2000
+Pulao,Dinner,Indian,Eggs,0.09,dozen,4.8,3300
+Pulao,Dinner,Indian,Milk,0.07,liter,1.9,1000
+Pulao,Dinner,Indian,Lentils,0.27,kg,0.9,5000
+Pulao,Dinner,Indian,Spices,0.24,kg,1.5,500
+Khichdi,Dinner,Indian,Eggs,0.29,dozen,4.8,3300
+Khichdi,Dinner,Indian,Milk,0.25,liter,1.9,1000
+Khichdi,Dinner,Indian,Chicken,0.1,kg,6.9,4300
+Khichdi,Dinner,Indian,Paneer,0.24,kg,8.0,5000
+Khichdi,Dinner,Indian,Rice,0.13,kg,2.7,2500
+Fried Rice,Dinner,Chinese,Oil,0.16,liter,3.0,2000
+Fried Rice,Dinner,Chinese,Chicken,0.28,kg,6.9,4300
+Fried Rice,Dinner,Chinese,Wheat Flour,0.14,kg,1.2,1800
+Fried Rice,Dinner,Chinese,Rice,0.14,kg,2.7,2500
+Hakka Noodles,Dinner,Chinese,Vegetables,0.14,kg,0.4,300
+Hakka Noodles,Dinner,Chinese,Lentils,0.28,kg,0.9,5000
+Hakka Noodles,Dinner,Chinese,Eggs,0.2,dozen,4.8,3300
+Chowmein,Dinner,Chinese,Chicken,0.16,kg,6.9,4300
+Chowmein,Dinner,Chinese,Paneer,0.26,kg,8.0,5000
+Chowmein,Dinner,Chinese,Vegetables,0.27,kg,0.4,300
+Chowmein,Dinner,Chinese,Spices,0.12,kg,1.5,500
+Pasta,Dinner,Continental,Eggs,0.23,dozen,4.8,3300
+Pasta,Dinner,Continental,Vegetables,0.3,kg,0.4,300
+Pasta,Dinner,Continental,Rice,0.28,kg,2.7,2500
+Soup,Dinner,Continental,Milk,0.18,liter,1.9,1000
+Soup,Dinner,Continental,Spices,0.27,kg,1.5,500
+Grilled Sandwich,Dinner,Continental,Vegetables,0.21,kg,0.4,300
+Grilled Sandwich,Dinner,Continental,Chicken,0.2,kg,6.9,4300
+Grilled Sandwich,Dinner,Continental,Spices,0.17,kg,1.5,500
+Pizza,Dinner,Italian,Eggs,0.13,dozen,4.8,3300
+Pizza,Dinner,Italian,Oil,0.25,liter,3.0,2000
+Pizza,Dinner,Italian,Chicken,0.24,kg,6.9,4300
+Pizza,Dinner,Italian,Lentils,0.23,kg,0.9,5000
+Pizza,Dinner,Italian,Milk,0.15,liter,1.9,1000
+Risotto,Dinner,Italian,Eggs,0.13,dozen,4.8,3300
+Risotto,Dinner,Italian,Chicken,0.09,kg,6.9,4300
+Risotto,Dinner,Italian,Lentils,0.22,kg,0.9,5000
+Risotto,Dinner,Italian,Spices,0.23,kg,1.5,500
+Lasagna,Dinner,Italian,Paneer,0.19,kg,8.0,5000
+Lasagna,Dinner,Italian,Vegetables,0.08,kg,0.4,300
+Lasagna,Dinner,Italian,Milk,0.05,liter,1.9,1000
+Samosa,Snacks,Fast Food,Wheat Flour,0.07,kg,1.2,1800
+Samosa,Snacks,Fast Food,Lentils,0.16,kg,0.9,5000
+Samosa,Snacks,Fast Food,Eggs,0.22,dozen,4.8,3300
+Pakora,Snacks,Fast Food,Rice,0.21,kg,2.7,2500
+Pakora,Snacks,Fast Food,Milk,0.24,liter,1.9,1000
+Pakora,Snacks,Fast Food,Wheat Flour,0.08,kg,1.2,1800
+Pakora,Snacks,Fast Food,Oil,0.13,liter,3.0,2000
+Vada Pav,Snacks,Fast Food,Spices,0.17,kg,1.5,500
+Vada Pav,Snacks,Fast Food,Chicken,0.12,kg,6.9,4300
+Vada Pav,Snacks,Fast Food,Oil,0.19,liter,3.0,2000
+Pav Bhaji,Snacks,Fast Food,Lentils,0.11,kg,0.9,5000
+Pav Bhaji,Snacks,Fast Food,Eggs,0.09,dozen,4.8,3300
+Pav Bhaji,Snacks,Fast Food,Milk,0.21,liter,1.9,1000
+Pav Bhaji,Snacks,Fast Food,Chicken,0.14,kg,6.9,4300
+Pav Bhaji,Snacks,Fast Food,Rice,0.07,kg,2.7,2500
+Ice Cream,Snacks,Desserts,Lentils,0.14,kg,0.9,5000
+Ice Cream,Snacks,Desserts,Milk,0.29,liter,1.9,1000
+Gulab Jamun,Snacks,Desserts,Spices,0.26,kg,1.5,500
+Gulab Jamun,Snacks,Desserts,Vegetables,0.21,kg,0.4,300
+Jalebi,Snacks,Desserts,Eggs,0.27,dozen,4.8,3300
+Jalebi,Snacks,Desserts,Chicken,0.27,kg,6.9,4300
+Jalebi,Snacks,Desserts,Oil,0.12,liter,3.0,2000
+Cake,Snacks,Desserts,Oil,0.29,liter,3.0,2000
+Cake,Snacks,Desserts,Chicken,0.3,kg,6.9,4300
+Cake,Snacks,Desserts,Wheat Flour,0.13,kg,1.2,1800
+Cake,Snacks,Desserts,Spices,0.21,kg,1.5,500
+Fresh Juice,Snacks,Healthy,Rice,0.09,kg,2.7,2500
+Fresh Juice,Snacks,Healthy,Paneer,0.16,kg,8.0,5000
+Fresh Juice,Snacks,Healthy,Lentils,0.12,kg,0.9,5000
+Fresh Juice,Snacks,Healthy,Vegetables,0.18,kg,0.4,300
+Fruit Chat,Snacks,Healthy,Paneer,0.17,kg,8.0,5000
+Fruit Chat,Snacks,Healthy,Chicken,0.06,kg,6.9,4300
+Fruit Chat,Snacks,Healthy,Wheat Flour,0.22,kg,1.2,1800
+Fruit Chat,Snacks,Healthy,Lentils,0.14,kg,0.9,5000
+Roasted Nuts,Snacks,Healthy,Chicken,0.27,kg,6.9,4300
+Roasted Nuts,Snacks,Healthy,Eggs,0.11,dozen,4.8,3300
+Roasted Nuts,Snacks,Healthy,Wheat Flour,0.28,kg,1.2,1800

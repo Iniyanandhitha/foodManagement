@@ -1,0 +1,35 @@
+{
+  "model_name": "Linear Regression",
+  "test_mae": 6.923049707288237,
+  "test_r2": 0.9958576514539004,
+  "features": [
+    "day_of_week",
+    "is_weekend",
+    "is_holiday",
+    "month",
+    "temperature",
+    "predicted_attendance",
+    "weather_encoded",
+    "event_type_encoded",
+    "meal_type_encoded"
+  ],
+  "weather_categories": [
+    "Cloudy",
+    "Rainy",
+    "Stormy",
+    "Sunny"
+  ],
+  "event_categories": [
+    "Conference",
+    "Cultural",
+    "Exam",
+    "Festival",
+    "Sports",
+    NaN
+  ],
+  "meal_categories": [
+    "Breakfast",
+    "Dinner",
+    "Lunch"
+  ]
+}

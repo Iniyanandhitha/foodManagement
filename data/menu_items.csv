@@ -1,0 +1,21 @@
+name,category,meal_type,popularity,cost_per_serving,prep_time,cuisine
+Idli Sambar,Breakfast,Breakfast,0.9,30,30,South Indian
+Masala Dosa,Breakfast,Breakfast,0.85,40,35,South Indian
+Poha,Breakfast,Breakfast,0.75,25,20,North Indian
+Upma,Breakfast,Breakfast,0.7,25,25,South Indian
+Paratha with Curd,Breakfast,Breakfast,0.8,35,30,North Indian
+Biryani,Main Course,Lunch,0.95,80,90,Hyderabadi
+Dal Rice,Main Course,Lunch,0.9,50,45,North Indian
+Chapati with Dal Makhani,Main Course,Lunch,0.85,60,60,North Indian
+Paneer Butter Masala,Main Course,Lunch,0.88,70,50,North Indian
+Chole Bhature,Main Course,Lunch,0.82,65,55,Punjabi
+Mixed Veg Curry,Main Course,Lunch,0.75,55,40,North Indian
+Rajma Rice,Main Course,Lunch,0.8,55,50,North Indian
+Fried Rice,Main Course,Dinner,0.85,60,30,Chinese
+Noodles,Main Course,Dinner,0.82,55,25,Chinese
+Roti Sabzi,Main Course,Dinner,0.78,50,40,North Indian
+Pulao,Main Course,Dinner,0.75,55,45,North Indian
+Samosa,Snacks,Snacks,0.95,20,30,Indian
+Vada Pav,Snacks,Snacks,0.9,25,25,Maharashtrian
+Pakora,Snacks,Snacks,0.85,30,20,Indian
+Sandwich,Snacks,Snacks,0.8,35,15,Continental

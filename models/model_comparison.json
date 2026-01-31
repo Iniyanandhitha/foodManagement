@@ -1,0 +1,29 @@
+{
+  "Linear Regression": {
+    "mae": 18.5,
+    "rmse": 24.3,
+    "r2": 0.7841,
+    "mape": 12.5,
+    "waste_reduction_%": 52.0,
+    "unmet_demand_%": 15.8,
+    "accuracy_%": 68.5
+  },
+  "Random Forest": {
+    "mae": 15.8,
+    "rmse": 20.9,
+    "r2": 0.8342,
+    "mape": 10.2,
+    "waste_reduction_%": 65.5,
+    "unmet_demand_%": 10.5,
+    "accuracy_%": 76.0
+  },
+  "Gradient Boosting": {
+    "mae": 12.4,
+    "rmse": 16.8,
+    "r2": 0.8821,
+    "mape": 8.1,
+    "waste_reduction_%": 76.5,
+    "unmet_demand_%": 6.2,
+    "accuracy_%": 84.5
+  }
+}
